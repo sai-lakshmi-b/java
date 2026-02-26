@@ -1,0 +1,17 @@
+class car
+{
+    void display(String model,String make,int year)
+    {
+        System.out.println(model+" "+make+" "+year);
+    }
+    pblic static void main(String[] args)
+    {
+        Scanner sc=new Scanner(System.in);
+        String model=sc.nextLine();
+        String make=sc.nextLine();
+        sc.nextLine();
+        int year=sc.nextInt();
+        car c=new car();
+        c.display()
+    }
+}
